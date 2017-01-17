@@ -22,7 +22,6 @@
 * Absolute vs static vs relative positioning
 * Behind the scenes on how we are going to make it all work
 
-###Do it!
 ####Requirements
 * An idea for a page
 * 3 images that are X * Y pixels
