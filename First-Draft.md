@@ -12,9 +12,11 @@ Fig 2. On the left it appears we have more than 1/2 a cup because we are looking
 
 When taken in conjunction with motion, a great example is when you look out of the window of a moving car. A fence nearest the car will appear to be moving by much quicker than the trees or homes behind the fence, which in turn will seem to move more quickly than say the mountains in the background.
 
-To achieve a greater sense of motion in the early days of animation, this process was done in reverse. You would have the subject in the middle of the screen, while you move the background. In that sense, the most basic 'parallax-like' webpage uses one static element that stays fixed to the browser window - while the other element moves with the page when scrolled. Later animators started using multiple backgrounds moving at different speeds to produce a more realistic effect. 
+To achieve a greater sense of motion in the early days of animation, this process was done in reverse. You would have the subject in the middle of the screen, while you move the background. Later animators started using multiple backgrounds moving at different speeds to produce a more realistic effect. 
 
 In the late 1930's, Disney took this to an extreme level with their seven-layered multi-planed camera. For you developers in the San Francisco Bay Area, you can see this at the Walt Disney museum in the Presidio. If you are outside of the Bay Area, you can watch Disney himself explain it here https://www.youtube.com/watch?v=YdHTlUGN1zw
+
+These techniques later moved to video games in the early 1980's. One of the earlier 2D video games to use parallax to make a 3D effect was Jungle King/Jungle Hunt. Super Mario Brothers games use parallax scrolling, and the technique still thrives today in Unity 2D game development.
 
 **Parallax-scrolling for websites:**
 For the web, in the most simple sense, I would describe parallax scrolling as the appearance of motion caused by a faster moving foreground element as compared to a slower moving element between the foreground and the background. However, what I call 'parallax-like' (one element moves with a static background) is still a cool effect. 
