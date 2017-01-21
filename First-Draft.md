@@ -27,9 +27,12 @@ Here is one of my favorite pages that uses that effect. It's a Brazilian Jiu Jit
 
 http://www.studio540.com/
 
-Importantly, besides being really clean, I like the responsiveness and how the effect is used to effectively go through all of the parts of what a typical martial arts webpage would want to display: 1) splash page, 2) facility photos, 
+Importantly, besides being really clean, I like the responsiveness and how the parallax-like effect is used to effectively go through all of the parts of what a typical martial arts webpage would want to display: 1) a splash page, 2) the instruction team, 3) the class schedule, 4) facility photos, 5) photos of the team training, 6) contact information all on a single page. The skilled designer manages to draw you through the entire site. Which brings me to... 
 
+**When to use a parallax-type scrolling page.
+1. When have a long single-page to navigate 
+1.  
 
-Which brings me to... 
+**Types
 
-** 
+**Bad examples
