@@ -29,7 +29,7 @@ http://www.studio540.com/
 
 Importantly, besides being really clean, I like the responsiveness and how the parallax-like effect is used to effectively go through all of the parts of what a typical martial arts webpage would want to display: 1) a splash page, 2) the instruction team, 3) the class schedule, 4) facility photos, 5) photos of the team training, 6) contact information all on a single page. The skilled designer manages to draw you through the entire site. Which brings me to... 
 
-**When to use a parallax-type scrolling page.
+**When to use a parallax-type scrolling page**
 1.When have a long single-page to navigate through
 1.When you want to tell as story
 1.When you want to display the best examples of what you have to sell
@@ -37,12 +37,12 @@ Importantly, besides being really clean, I like the responsiveness and how the p
 
 By using the techniques correctly, you can highlight key points of your presentation. Or perhaps just through in little extras that you want the user to pay attention to. 
 
-**Some award winning extreme examples
+**Some award winning extreme examples**
 You can find sites that catalog some of the best of the best websites that use a certain technology. By checking some out, I found a couple of examples of parallax sites that won some awards. The first however actually isn't a parallax site (or at leat I don't consider it a true parallax site), again because it is using fixed backgrounds and a moving foreground. Nonetheless, it's pretty cool:
 http://porschevolution.com/#
 
 The next example is really over the top:
 http://www.sbs.com.au/theboat/
 
-**How it's done
+**How it's done**
 Well, here's the deal. There are various methods to accomplish these effects. We have already discussed 
