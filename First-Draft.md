@@ -14,10 +14,22 @@ When taken in conjunction with motion, a great example is when you look out of t
 
 To achieve a greater sense of motion in the early days of animation, this process was done in reverse. You would have the subject in the middle of the screen, while you move the background. Later animators started using multiple backgrounds moving at different speeds to produce a more realistic effect. 
 
-In the late 1930's, Disney took this to an extreme level with their seven-layered multi-planed camera. For you developers in the San Francisco Bay Area, you can see this at the Walt Disney museum in the Presidio. If you are outside of the Bay Area, you can watch Disney himself explain it here https://www.youtube.com/watch?v=YdHTlUGN1zw
+In the late 1930's, Disney took this to an extreme level with their seven-layered multi-planed camera. For you budding developers in the San Francisco Bay Area, you can see this at the Walt Disney museum in the Presidio, along with an explanation of how it works. If you are outside of the Bay Area, you can watch Disney himself explain it here https://www.youtube.com/watch?v=YdHTlUGN1zw
 
-These techniques later moved to video games in the early 1980's. One of the earlier 2D video games to use parallax to make a 3D effect was Jungle King/Jungle Hunt. Super Mario Brothers games use parallax scrolling, and the technique still thrives today in Unity 2D game development.
+One of the most important take-aways from the explanation of how it works is that the scenes are broken up by distance onto different planes by painting the scenes onto different pieces of glass. The background (in Disney's example, the background contains the moon), does not move. To make a 3D effect the pieces of glass can be moved forward or backward. Thus, the moon will stay the same size, where as the elements that are on the closest piece of glass will change size more rapidly.
+
+For side to side motion, animators could let the background remain stationary or move very little, while closer elements on different planes moved at different rates from side to side. These techniques stood the test of time, and were later moved to video games in the early 1980's. One of the first 2D video games to use parallax to make a 3D effect was Jungle King/Jungle Hunt from Taito. A game where the explorer Dudley races to save Penelope in the dangerous jungle. If you want to see how archaic games were back then, check out the Atari 2600 version of the game https://www.youtube.com/watch?v=NWJYhUzyR6g. Of course Super Mario Brothers games use parallax scrolling, and the technique still thrives today in Unity 2D game development.
 
 **Parallax-scrolling for websites:**
-For the web, in the most simple sense, I would describe parallax scrolling as the appearance of motion caused by a faster moving foreground element as compared to a slower moving element between the foreground and the background. However, what I call 'parallax-like' (one element moves with a static background) is still a cool effect. 
+For the web, in the most simple sense, I would describe parallax scrolling as the appearance of motion caused by a faster moving foreground element as compared to a slower moving element between the foreground and the background. However, what I call 'parallax-like' (one group of elements move while others remain on a static background) is still a cool effect. 
 
+Here is one of my favorite pages that uses that effect. It's a Brazilian Jiu Jitsu school homepage. I like it because it's clean, and I also happen to know some of the people in the pictures ;) 
+
+http://www.studio540.com/
+
+Importantly, besides being really clean, I like the responsiveness and how the effect is used to effectively go through all of the parts of what a typical martial arts webpage would want to display: 1) splash page, 2) facility photos, 
+
+
+Which brings me to... 
+
+** 
