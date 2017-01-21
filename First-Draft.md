@@ -1,5 +1,5 @@
-
-**What is parallax?**
+# A Primer on Parallax
+## What is parallax?
 In the website design world, parallax-scrolling is a technique used to add a sense of depth and motion to web pages as the user scrolls downward, or up for that matter, along the page. This adds some sugar and spice to what could otherwise be a flat static web page. Now, while the technique is several years, it is still a part of modern front-end web design and creates a great effect when used wisely. 
 
 Parallax itself is a term used to describe the apparent displacement of an object when viewed from different positions (usually involving different angles). In fact because objects that are closer to us have a larger apparent displacement than more distant objects we can determine distances. Parallax is calculated based on the angle of inclination, which I would describe as the angle between the observer and the object, and the normal line that describes the shortest distance to the line or plane that the observer may move along. 
@@ -21,7 +21,7 @@ One of the most important take-aways from the explanation of how it works is tha
 
 For side to side motion, animators could let the background remain stationary or move very little, while closer elements on different planes moved at different rates from side to side. These techniques stood the test of time, and were later moved to video games in the early 1980's. One of the first 2D video games to use parallax to make a 3D effect was Jungle King/Jungle Hunt from Taito. A game where the explorer Dudley races to save Penelope in the dangerous jungle. If you want to see how archaic games were back then, check out the Atari 2600 version of the game https://www.youtube.com/watch?v=NWJYhUzyR6g. Of course Super Mario Brothers games use parallax scrolling, and the technique still thrives today in Unity 2D game development.
 
-**Parallax-scrolling for websites:**
+##Parallax-scrolling for websites
 For the web, in the most simple sense, I would describe parallax scrolling as the appearance of motion caused by a faster moving foreground element as compared to a slower moving element between the foreground and the background. However, what I call 'parallax-like' (one group of elements move while others remain on a static background) is still a cool effect. 
 
 Here is one of my favorite pages that uses that effect. It's a Brazilian Jiu Jitsu school homepage. I like it because it's clean, and I also happen to know some of the people in the pictures ;) 
@@ -30,29 +30,29 @@ http://www.studio540.com/
 
 Importantly, besides being really clean, I like the responsiveness and how the parallax-like effect is used to effectively go through all of the parts of what a typical martial arts webpage would want to display: 1) a splash page, 2) the instruction team, 3) the class schedule, 4) facility photos, 5) photos of the team training, 6) contact information all on a single page. The skilled designer manages to draw you through the entire site. Which brings me to... 
 
-**When to use a parallax-type scrolling page**
+##When to use a parallax-type scrolling page
 Here are some examples of when you want to use a parallax effect:
-1.When have a long single-page to navigate through
-1.When you want to tell as story
-1.When you want to display the best examples of what you have to sell
-1.When you have a few pages that surround a single theme (like the martial arts school case, a small business with a single focus, or a service such as a law or medical office).
-1.Portfolio pages - showcase some of your best work if you are an artist or designer
+1. When have a long single-page to navigate through
+1. When you want to tell as story
+1. When you want to display the best examples of what you have to sell
+1. When you have a few pages that surround a single theme (like the martial arts school case, a small business with a single focus, or a service such as a law or medical office).
+1. Portfolio pages - showcase some of your best work if you are an artist or designer
 
 Some of examples when not to use it:
-1.A site designed to display a lot of information, like a state government site
-2.For an e-commerce site. Could you imagine everything on eBay on one page?
-3.A site for a large business organization
+1. A site designed to display a lot of information, like a state government site
+1. For an e-commerce site. Could you imagine everything on eBay on one page?
+1. A site for a large business organization
 
 However, by using the techniques correctly and when warranted, you can highlight key points of your presentation. Or perhaps just through in little extras that you want the user to pay attention to. 
 
-**Some award winning extreme examples**
+##Some award winning extreme examples
 You can find sites that catalog some of the best of the best websites that use a certain technology. By checking some out, I found a couple of examples of parallax sites that won some awards. The first however actually isn't a parallax site (or at leat I don't consider it a true parallax site), again because it is using fixed backgrounds and a moving foreground. Nonetheless, it's pretty cool:
 http://porschevolution.com/#
 
 The next example is really over the top:
 http://www.sbs.com.au/theboat/
 
-**How it's done**
+##Methods and Concerns
 Well, here's the deal. There are various methods to accomplish these effects. We have already discussed using a fixed background and a moving foreground for a parallax-like scrolling effect. For true parallax sites, there are many methods available to provide animation. 
 
 Raster: 
@@ -60,6 +60,5 @@ Layering:
 Pattern: 
 Sprite: 
 
-**Pitfalls**
 There are several concerns when using parallax on your web designs. For the sake of this transcript, I personally was looking to learn a little more about CSS, so the first concern that matches up is that many of the techniques require JavaScript and many write websites with additional libraries or frameworks such as JQuery. This is fine for many browsers, but as we move towards mobile development and notepad devices, 
 Other's note 
