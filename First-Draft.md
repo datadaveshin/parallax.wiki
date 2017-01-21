@@ -55,3 +55,14 @@ http://www.sbs.com.au/theboat/
 **How it's done**
 Well, here's the deal. There are various methods to accomplish these effects. We have already discussed using a fixed background and a moving foreground for a parallax-like scrolling effect. For true parallax sites, there are many methods available to provide animation. 
 
+Raster: This method entails compositing and refreshing pixel lines in an image in a top to bottom order. A small delay is introduced between drawing individual lines.
+
+Layers Method: In this method, multiple layers are defined and made to move vertically or horizontally while scrolling at different speeds. Layer movement may be automatic or user-controlled.
+
+Pattern Manipulation: This method creates parallax by floating multiple screens over repeated backgrounds.
+
+Sprite: This method entails compositing various images into one that’s made of pseudo-layers. By positioning the image at different angles, only one part of it will be visible. This method also creates a 3-dimensional effect on flat images.
+
+**Pitfalls**
+There are several concerns when using parallax on your web designs. For the sake of this transcript, I personally was looking to learn a little more about CSS, so the first concern that matches up is that many of the techniques require JavaScript and many write websites with additional libraries or frameworks such as JQuery. This is fine for many browsers, but as we move towards mobile development and notepad devices, 
+Other's note 
