@@ -36,7 +36,7 @@ Here are some examples of when you want to use a parallax effect:
 1.When you want to tell as story
 1.When you want to display the best examples of what you have to sell
 1.When you have a few pages that surround a single theme (like the martial arts school case, a small business with a single focus, or a service such as a law or medical office).
-1.Showcase some of your best work if you are an artist or designer
+1.Portfolio pages - showcase some of your best work if you are an artist or designer
 
 Some of examples when not to use it:
 1.A site designed to display a lot of information, like a state government site
