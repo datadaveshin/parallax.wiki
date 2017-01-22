@@ -9,4 +9,8 @@ https://envato.com/blog/parallax-scrolling-in-web-design/
 https://clickrain.com/blog/parallax-scrolling-examples-and-history
 https://envato.com/blog/parallax-scrolling-in-web-design/
 https://cyberchimps.com/parallax-web-design/
+http://keithclark.co.uk/articles/pure-css-parallax-websites/
 https://www.unleashed-technologies.com/blog/2013/08/15/what-parallax-web-design-%E2%80%93-definitions-tips-considerations
+https://www.youtube.com/watch?v=n9zLJ0I8Djk
+http://keithclark.co.uk/articles/practical-css-parallax/
+https://learn-the-web.algonquindesign.ca/topics/css-animations-effects/
